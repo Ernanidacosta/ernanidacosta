@@ -9,6 +9,8 @@
 - Na Wings como Desenvolvedor Backend Python, atuei no desenvolvimento web utilizando Python, Django, GraphQL, Redis, RabbitMQ, PostgreSQL, Docker, Scrum, Jira, Git.
 
 - Na Germinare como desenvolvedor backend atuo usando Python, FastAPI, e PostgreSQL, desenvolvendo uma plataforma interna de suporte à consultoria, e CRM interno
+
+- Na Algar com Dev Python RPA
 ----
 
 ## 🚀 Minhas Skills
